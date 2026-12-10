@@ -22,7 +22,7 @@
     없으면 Inter로 대체된다 (사용자 결정). 폰트 파일을 public/fonts에 넣지 말 것.
   - 제목 서체 순서는 SF Pro Display → Pretendard → Inter (맥에서도 한글 제목이 Pretendard로 나오게, tokens.css 주석)
 - 파비콘은 만들지 않는다 (사용자 결정, 2026-12-09)
-- 배포: GitHub Pages (https://creatorria.github.io/Safeguardi/), `main` 푸시 시 GitHub Actions가 자동 배포
+- 배포: GitHub Pages (https://dahye831.github.io/Safeguardi/), `main` 푸시 시 GitHub Actions가 자동 배포
 - Prettier로 포맷 (`npm run format`), git으로 버전 관리
 
 ## 폴더 구조

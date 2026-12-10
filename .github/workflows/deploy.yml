@@ -1,5 +1,5 @@
 # main 브랜치에 푸시하면 Vite로 빌드해서 GitHub Pages에 배포한다.
-# 결과 주소: https://creatorria.github.io/Safeguardi/
+# 결과 주소: https://dahye831.github.io/Safeguardi/
 name: Deploy to GitHub Pages
 
 on:

@@ -5,7 +5,7 @@ Figma Community 공개 시안을 HTML / CSS / 바닐라 JS로 구현한 **시안
 데스크톱·모바일 시안을 기준으로 태블릿 등 중간 화면까지 반응형으로 구현하고,
 라이트/다크 테마와 웹 접근성(키보드 조작, 명도 대비 AA, 시맨틱 마크업)을 함께 다뤘습니다.
 
-**🔗 사이트 보기: https://creatorria.github.io/Safeguardi/**
+**🔗 사이트 보기: https://dahye831.github.io/Safeguardi/**
 
 > 8개 섹션의 마크업, 스타일(반응형, 라이트/다크), 이미지·아이콘 에셋, 한글 문구까지 완성했습니다.
 
